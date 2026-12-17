@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan for the Admin-controlled responsive first-load Advertisement Popup (stored without DB/SQL changes) and per-item Wholesale Offer tag, highlighted Offer details view, Admin controls, and copyable Supabase SQL query panel.",
+  "updatedAt":  "2026-11-19T12:22:42.411428597Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

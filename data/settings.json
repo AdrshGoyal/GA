@@ -1,0 +1,39 @@
+{
+  "businessName": "GOYAL AGENCIES",
+  "tagline": "Wholesale Distributorship & Bulk Supply ",
+  "city": "Gohad",
+  "district": "Bhind",
+  "state": "Madhya Pradesh",
+  "address": "Goyal Agencies Ganj Bazar, Gohad, District Bhind, M.P. - 477116",
+  "pincode": "477116",
+  "phone": "+91 62661 57385",
+  "altPhone": "+91 62661 57385",
+  "whatsapp": "+916266157385",
+  "email": "goyaladarsh49@gmail.com",
+  "googleMapsUrl": "https://maps.app.goo.gl/JhagBzNpMLV4YhCG9",
+  "gstin": "23AFDPG2271D1Z5",
+  "aboutUs": "Goyal Agencies is a trusted wholesale distributor and bulk supplier located in Gohad, District Bhind (M.P.). We supply genuine quality Products, to retailers, sweet shops, caterers, and bulk buyers with competitive wholesale pricing and reliable regional dispatch.",
+  "serviceArea": "Malanpur to Gohad to  Mehgaon.",
+  "businessHours": "Mon - Sat: 9:00 AM to 9:00 PM (Sunday: Bulk Dispatch on Prior Booking)",
+  "minOrderPolicy": "Wholesale bulk pack quantities only. Minimum order limits vary by commodity (Bags, Cartons, Tins).",
+  "dispatchInfo": "Fast dispatch and direct transport delivery across Chambal & Gwalior division. Reliable vehicle booking available for regional supply.",
+  "logoUrl": "/logo.png",
+  "catalogueExportConfig": {
+    "showImage": true,
+    "showPrice": true,
+    "showQuantity": true,
+    "showMinOrder": true,
+    "showBrand": false,
+    "showDescription": true,
+    "showAvailability": true,
+    "priceNote": "Wholesale rates fluctuate with daily market arrivals. Contact desk for current net booking prices.",
+    "customHeaderTitle": "WHOLESALE PRODUCT CATALOGUE",
+    "adPopup": {
+      "enabled": false,
+      "imageUrl": "https://xxieheruzspnkooiapnj.supabase.co/storage/v1/object/public/goyal-assets/uploads/prod_1795091500813_fuio4j.png",
+      "altText": "",
+      "headerText": "OFFER LIVE NOW",
+      "headerSubtext": "on Every products for limited time"
+    }
+  }
+}

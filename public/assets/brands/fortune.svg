@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <rect width="200" height="80" rx="10" fill="#ffffff"/>
+  <rect x="15" y="18" width="44" height="44" rx="8" fill="#e11d48"/>
+  <text x="37" y="46" fill="#ffffff" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="24" text-anchor="middle">F</text>
+  <text x="70" y="42" fill="#0f172a" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="18" letter-spacing="1">FORTUNE</text>
+  <text x="70" y="56" fill="#e11d48" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="700" font-size="8" letter-spacing="1.5">EDIBLE OILS &amp; FMCG</text>
+</svg>

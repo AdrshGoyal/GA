@@ -1,0 +1,6 @@
+{
+  "name": "Goyal Agencies - Wholesale Catalogue",
+  "description": "B2B wholesale product catalogue and direct enquiry platform for Goyal Agencies in Gohad, Bhind.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

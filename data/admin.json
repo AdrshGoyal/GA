@@ -1,0 +1,9 @@
+{
+  "id": "admin-root",
+  "email": "goyaladarsh49@gmail.com",
+  "passwordHash": "ecfee3f548551b00f2a6daddb4238d236bc6bc0dd36ff7461f2cad26177706d5bb26bba736c67678afd92a167014cccf9fe05ea1b4f00e1cdf45432a623b3778",
+  "salt": "05d35a39439065d31a52ee811fdfe240",
+  "secretCodeHash": "bb104435585365905f5a7a1d6be8b5b452a3ea145f7b3a68ca0911deff3910a779a11ba7d285c5b68c96837b77940d4f97c0c42b2d8d9ebdd702dc6817c95488",
+  "secretCodeSalt": "f8d1bfab1c82b9e5d8bc4878898b9ff6",
+  "updatedAt": "2026-12-17T15:44:06.178+00:00"
+}

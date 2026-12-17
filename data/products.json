@@ -1,0 +1,22 @@
+[
+  {
+    "id": "prod-mxrskp0x-unic",
+    "name": "krishnora",
+    "brand": "goyal",
+    "categoryId": "cat-mxhl4dzw-3hgr",
+    "packSize": "50 kg Bag",
+    "price": "",
+    "description": "agarbatti",
+    "image": "https://xxieheruzspnkooiapnj.supabase.co/storage/v1/object/public/goyal-assets/uploads/prod_1797525983194_7wnhgi.png",
+    "availability": "IN_STOCK",
+    "isFeatured": true,
+    "whatsappEnabled": true,
+    "minQuantity": "5 Bags",
+    "tags": [],
+    "offerEnabled": true,
+    "offerTitle": "OFFER",
+    "offerDetails": "Buy 50 get 10 free",
+    "createdAt": "2026-12-17T16:46:48.753+00:00",
+    "updatedAt": "2026-12-17T16:48:00.928+00:00"
+  }
+]

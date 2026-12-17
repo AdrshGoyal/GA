@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#ffffff" rx="16"/>
+  <!-- Outer Finder Pattern Top-Left -->
+  <rect x="25" y="25" width="60" height="60" rx="8" fill="#1e293b"/>
+  <rect x="35" y="35" width="40" height="40" rx="4" fill="#ffffff"/>
+  <rect x="43" y="43" width="24" height="24" rx="2" fill="#4338ca"/>
+
+  <!-- Outer Finder Pattern Top-Right -->
+  <rect x="215" y="25" width="60" height="60" rx="8" fill="#1e293b"/>
+  <rect x="225" y="35" width="40" height="40" rx="4" fill="#ffffff"/>
+  <rect x="233" y="43" width="24" height="24" rx="2" fill="#4338ca"/>
+
+  <!-- Outer Finder Pattern Bottom-Left -->
+  <rect x="25" y="215" width="60" height="60" rx="8" fill="#1e293b"/>
+  <rect x="35" y="225" width="40" height="40" rx="4" fill="#ffffff"/>
+  <rect x="43" y="233" width="24" height="24" rx="2" fill="#4338ca"/>
+
+  <!-- Simulated QR Data Grid Elements -->
+  <g fill="#1e293b">
+    <rect x="95" y="30" width="12" height="12" rx="2"/>
+    <rect x="115" y="30" width="12" height="12" rx="2"/>
+    <rect x="145" y="30" width="24" height="12" rx="2"/>
+    <rect x="175" y="30" width="12" height="24" rx="2"/>
+    <rect x="195" y="30" width="12" height="12" rx="2"/>
+
+    <rect x="95" y="50" width="24" height="12" rx="2"/>
+    <rect x="135" y="50" width="12" height="12" rx="2"/>
+    <rect x="155" y="50" width="24" height="12" rx="2"/>
+    <rect x="195" y="50" width="12" height="12" rx="2"/>
+
+    <rect x="95" y="70" width="12" height="12" rx="2"/>
+    <rect x="115" y="70" width="24" height="12" rx="2"/>
+    <rect x="145" y="70" width="12" height="12" rx="2"/>
+    <rect x="165" y="70" width="12" height="24" rx="2"/>
+    <rect x="185" y="70" width="20" height="12" rx="2"/>
+
+    <rect x="30" y="95" width="12" height="24" rx="2"/>
+    <rect x="50" y="95" width="12" height="12" rx="2"/>
+    <rect x="70" y="95" width="24" height="12" rx="2"/>
+    <rect x="105" y="95" width="12" height="12" rx="2"/>
+    <rect x="125" y="95" width="24" height="12" rx="2"/>
+    <rect x="155" y="95" width="12" height="24" rx="2"/>
+    <rect x="175" y="95" width="24" height="12" rx="2"/>
+    <rect x="215" y="95" width="12" height="12" rx="2"/>
+    <rect x="235" y="95" width="24" height="12" rx="2"/>
+    <rect x="265" y="95" width="12" height="24" rx="2"/>
+
+    <rect x="30" y="125" width="24" height="12" rx="2"/>
+    <rect x="65" y="125" width="12" height="12" rx="2"/>
+    <rect x="85" y="125" width="24" height="12" rx="2"/>
+    <rect x="185" y="125" width="12" height="12" rx="2"/>
+    <rect x="205" y="125" width="24" height="12" rx="2"/>
+    <rect x="235" y="125" width="12" height="24" rx="2"/>
+    <rect x="255" y="125" width="20" height="12" rx="2"/>
+
+    <rect x="30" y="145" width="12" height="12" rx="2"/>
+    <rect x="50" y="145" width="24" height="12" rx="2"/>
+    <rect x="80" y="145" width="12" height="24" rx="2"/>
+    <rect x="195" y="145" width="24" height="12" rx="2"/>
+    <rect x="235" y="155" width="12" height="12" rx="2"/>
+    <rect x="255" y="145" width="20" height="12" rx="2"/>
+
+    <rect x="30" y="175" width="24" height="12" rx="2"/>
+    <rect x="65" y="175" width="12" height="12" rx="2"/>
+    <rect x="85" y="175" width="20" height="12" rx="2"/>
+    <rect x="115" y="175" width="12" height="24" rx="2"/>
+    <rect x="135" y="175" width="24" height="12" rx="2"/>
+    <rect x="165" y="175" width="12" height="12" rx="2"/>
+    <rect x="185" y="175" width="24" height="12" rx="2"/>
+    <rect x="215" y="175" width="12" height="24" rx="2"/>
+    <rect x="235" y="175" width="24" height="12" rx="2"/>
+    <rect x="265" y="175" width="12" height="12" rx="2"/>
+
+    <rect x="95" y="205" width="24" height="12" rx="2"/>
+    <rect x="135" y="205" width="12" height="12" rx="2"/>
+    <rect x="155" y="205" width="24" height="12" rx="2"/>
+    <rect x="185" y="205" width="12" height="24" rx="2"/>
+    <rect x="205" y="205" width="20" height="12" rx="2"/>
+    <rect x="235" y="205" width="12" height="12" rx="2"/>
+    <rect x="255" y="205" width="20" height="12" rx="2"/>
+
+    <rect x="95" y="225" width="12" height="12" rx="2"/>
+    <rect x="115" y="225" width="24" height="12" rx="2"/>
+    <rect x="145" y="225" width="12" height="24" rx="2"/>
+    <rect x="165" y="225" width="12" height="12" rx="2"/>
+    <rect x="215" y="225" width="12" height="24" rx="2"/>
+    <rect x="235" y="225" width="24" height="12" rx="2"/>
+
+    <rect x="95" y="245" width="24" height="12" rx="2"/>
+    <rect x="125" y="245" width="12" height="12" rx="2"/>
+    <rect x="165" y="245" width="24" height="12" rx="2"/>
+    <rect x="205" y="245" width="12" height="12" rx="2"/>
+    <rect x="225" y="255" width="24" height="12" rx="2"/>
+    <rect x="255" y="245" width="20" height="12" rx="2"/>
+  </g>
+
+  <!-- Center Badge: UPI Payment -->
+  <rect x="110" y="110" width="80" height="80" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="116" y="116" width="68" height="68" rx="8" fill="#4338ca"/>
+  <text x="150" y="145" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="16" text-anchor="middle">UPI</text>
+  <text x="150" y="162" fill="#fbbf24" font-family="Arial, sans-serif" font-weight="700" font-size="9" text-anchor="middle">BHIM / GPAY</text>
+  <text x="150" y="174" fill="#ffffff" font-family="Arial, sans-serif" font-weight="600" font-size="7" text-anchor="middle">Goyal Agencies</text>
+</svg>

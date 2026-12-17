@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat-mxhl1oi8-rupi",
+    "name": "Godfrey Philips India(Cigrates)",
+    "description": "Cigrates",
+    "order": 1
+  },
+  {
+    "id": "cat-mxhl2ms4-9092",
+    "name": "Sargam (Soap & Detergent)",
+    "description": "Soap & Detergents",
+    "order": 2
+  },
+  {
+    "id": "cat-mxhl3uak-dy5x",
+    "name": "Pujari(Puja Items)",
+    "description": "Puja Items",
+    "order": 3
+  },
+  {
+    "id": "cat-mxhl4dzw-3hgr",
+    "name": "Zed Black(Agarbatti and Dhoop batti)",
+    "description": "Agarbatti and Dhoop batti",
+    "order": 4
+  },
+  {
+    "id": "cat-mxrsf4pf-ykby",
+    "name": "Kinder Joy, Tic-Tac",
+    "description": "chocolates",
+    "order": 5
+  }
+]

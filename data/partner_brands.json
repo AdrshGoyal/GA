@@ -1,0 +1,35 @@
+[
+  {
+    "id": "brand-mx7ys15u-uozm",
+    "name": "Glory Phillips India",
+    "logo": "https://xxieheruzspnkooiapnj.supabase.co/storage/v1/object/public/goyal-assets/uploads/prod_1796327094865_apl73g.png",
+    "description": "",
+    "website": "",
+    "category": "Cigrates",
+    "order": 1,
+    "isActive": true,
+    "createdAt": "2026-12-03T19:45:05.25+00:00"
+  },
+  {
+    "id": "brand-mx7yqxh8-gkim",
+    "name": "Zed Black",
+    "logo": "https://xxieheruzspnkooiapnj.supabase.co/storage/v1/object/public/goyal-assets/uploads/prod_1796327023676_rgok11.png",
+    "description": "",
+    "website": "",
+    "category": "AgarBatti & DhoopBatti",
+    "order": 2,
+    "isActive": true,
+    "createdAt": "2026-12-03T19:44:13.82+00:00"
+  },
+  {
+    "id": "brand-mx7ysxvi-mm3o",
+    "name": "Sargam",
+    "logo": "https://xxieheruzspnkooiapnj.supabase.co/storage/v1/object/public/goyal-assets/uploads/prod_1796327145445_iqa8tr.png",
+    "description": "",
+    "website": "",
+    "category": "Soap &Detergent",
+    "order": 3,
+    "isActive": true,
+    "createdAt": "2026-12-03T19:45:47.646+00:00"
+  }
+]

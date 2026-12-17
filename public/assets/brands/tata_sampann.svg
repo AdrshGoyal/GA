@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <rect width="200" height="80" rx="10" fill="#ffffff"/>
+  <rect x="15" y="18" width="44" height="44" rx="8" fill="#4338ca"/>
+  <text x="37" y="47" fill="#ffffff" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="20" text-anchor="middle">TS</text>
+  <text x="70" y="40" fill="#0f172a" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="900" font-size="15" letter-spacing="0.5">TATA SAMPANN</text>
+  <text x="70" y="55" fill="#4338ca" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="700" font-size="8" letter-spacing="1">UNPOLISHED PULSES</text>
+</svg>
